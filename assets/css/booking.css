@@ -1,0 +1,88 @@
+/* ================================== */
+/* СТИЛИ ДЛЯ СЕКЦИИ ЗАПИСИ (BOOKING)  */
+/* ================================== */
+
+.booking {
+    background-color: #fff; /* Белый фон, чтобы выделить форму */
+    padding: 100px 20px;
+    box-sizing: border-box;
+}
+.booking__container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 500px;
+    margin: -40px auto 50px auto;
+    line-height: 1.6;
+}
+
+.booking-form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Две колонки */
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Модификатор, чтобы поле занимало всю ширину */
+.form-group-full {
+    grid-column: 1 / -1;
+}
+
+.booking-form label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.booking-form input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-form input:focus {
+    outline: none;
+    border-color: #e83e8c;
+    box-shadow: 0 0 0 3px rgba(232, 62, 140, 0.2);
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 18px;
+    font-size: 1.1rem;
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 600px) {
+    .booking {
+        padding: 60px 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr; /* Одна колонка */
+    }
+
+    .section-subtitle {
+        margin-bottom: 40px;
+    }
+}

@@ -1,0 +1,62 @@
+/* ======================================================= */
+/* === НОВЫЙ CSS ДЛЯ ПОРТФОЛИО НА SPLIDE.JS === */
+/* ======================================================= */
+.portfolio {
+    padding: 100px 20px;
+    background-color: #f8f9fa;
+}
+
+.portfolio .section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0 0 15px 0;
+    color: #333;
+}
+.portfolio .section-subtitle {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto 50px auto;
+    color: #666;
+}
+
+/* Карточка остается такой же, как и была */
+.portfolio-card {
+    cursor: pointer;
+    height: 450px;
+    border-radius: 16px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Стилизация стрелок Splide */
+.splide__arrow {
+    background: #fff;
+    opacity: 1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.splide__arrow svg {
+    fill: #333;
+}
+.splide__arrow:hover {
+    background: #e83e8c;
+}
+.splide__arrow:hover svg {
+    fill: #fff;
+}
+.splide__pagination {
+    bottom: -2em; /* Опускаем точки вниз */
+}
+.splide__pagination__page.is-active {
+    background: #e83e8c;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .portfolio {
+        padding: 60px 20px;
+    }
+    .portfolio-card {
+        height: 400px;
+    }
+}
